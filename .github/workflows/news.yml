@@ -1,0 +1,48 @@
+name: news
+
+on:
+  schedule:
+    - cron: "0 */4 * * *" 
+    - cron: "30 5 * * *" 
+  workflow_dispatch:
+    inputs:
+      report:
+        description: "Lancer aussi le rapport"
+        type: boolean
+        default: false
+
+concurrency: archive
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - run: uv sync
+
+      - name: Collecte
+        if: github.event.schedule != '30 5 * * *' && !inputs.report
+        run: uv run ai-dailynews-collect
+
+      - name: Rapport
+        if: github.event.schedule == '30 5 * * *' || inputs.report
+        run: uv run ai-dailynews-report
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          EMAIL_ADDRESS: ${{ secrets.EMAIL_ADDRESS }}
+          EMAIL_APP_PASSWORD: ${{ secrets.EMAIL_APP_PASSWORD }}
+          EMAIL_SMTP_SERVER: ${{ secrets.EMAIL_SMTP_SERVER }}
+
+      - name: Sauvegarde de l'archive
+        if: always()
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || (git commit -m "collect: update archive" && git push)
