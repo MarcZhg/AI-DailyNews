@@ -47,10 +47,11 @@ def render_rss(items):
     )
 
 
-def render_story(brief):
+def render_story(brief, with_reason=True):
     s = brief.story
+    reason = f"Reason: {s.reason}\n" if with_reason else ""
     return (f"<story>\nTitle: {s.title}\nSection: {s.section}\n"
-            f"Summary: {s.summary}\nReason: {s.reason}\n</story>\n\n"
+            f"Summary: {s.summary}\nReason: {reason}\n</story>\n\n"
             f"<rss_items>\n{render_rss(brief.items)}\n</rss_items>")
 
 
@@ -112,7 +113,7 @@ async def write_all_stories(briefs, notes):
 
 async def write_story(brief, note):
     agent = Agent(name="Story Writer Agent", instructions=story_writer_instructions, model=MODEL_NAME, output_type=StoryReport)
-    input = f"{render_story(brief)}\n\n<research>\n{render_note(note)}\n</research>"
+    input = f"{render_story(brief, with_reason=False)}\n\n<research>\n{render_note(note)}\n</research>"
     result = await Runner.run(agent, input)
     return result.final_output
 
