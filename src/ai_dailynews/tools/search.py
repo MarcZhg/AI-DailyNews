@@ -26,10 +26,10 @@ def truncate(text, max_chars=MAX_CHARS):
 
 
 def format_source(index, url, doc):
-    header = [f"Titre : {doc.title}" if doc.title else None,
-              f"Site : {doc.sitename}" if doc.sitename else None,
-              f"Date : {doc.date}" if doc.date else None,
-              f"URL : {url}"]
+    header = [f"Title: {doc.title}" if doc.title else None,
+              f"Site: {doc.sitename}" if doc.sitename else None,
+              f"Date: {doc.date}" if doc.date else None,
+              f"URL: {url}"]
     header = "\n".join(line for line in header if line)
     return f'<source index="{index}">\n{header}\n\n{truncate(clean_text(doc.text))}\n</source>'
 
@@ -51,7 +51,7 @@ def search_tool(query: str) -> str:
         with DDGS() as ddgs:
             results = ddgs.text(query, max_results=10)
     except Exception as e:
-        return f"Erreur lors de la recherche web : {e}"
+        return f"Web search failed: {e}"
 
     sources = []
     for r in results:
@@ -76,5 +76,5 @@ def search_tool(query: str) -> str:
         time.sleep(1)
 
     if not sources:
-        return f"Aucune information additionnelle n'a pu être extraite pour la requête : {query}"
-    return f"Résultats pour la requête : {query}\n\n" + "\n\n".join(sources)
+        return f"No readable page could be extracted for the query: {query}"
+    return f"Results for the query: {query}\n\n" + "\n\n".join(sources)
