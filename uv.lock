@@ -13,6 +13,7 @@ dependencies = [
     { name = "feedparser" },
     { name = "openai-agents" },
     { name = "trafilatura" },
+    { name = "tzdata" },
 ]
 
 [package.metadata]
@@ -23,6 +24,7 @@ requires-dist = [
     { name = "feedparser", specifier = ">=6.0.14" },
     { name = "openai-agents", specifier = ">=0.26.1" },
     { name = "trafilatura", specifier = ">=2.4.0" },
+    { name = "tzdata", specifier = ">=2026.6" },
 ]
 
 [[package]]
