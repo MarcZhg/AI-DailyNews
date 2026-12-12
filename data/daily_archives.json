@@ -1,10 +1,4 @@
 {
-    "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html": {
-        "title": "Le vapotage bientôt taxé dans toute l’Europe",
-        "summary": "Un accord pour harmoniser la fiscalité européenne a été trouvé, vendredi 11 décembre. La Commission européenne et les 27 Etats membres estiment qu’il faut utiliser l’arme fiscale pour réduire la consommation à presque zéro d’ici 2040, dans le cadre d’un plan de lutte contre le cancer.",
-        "link": "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
-        "published": "2026-12-11T19:24:25+00:00"
-    },
     "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html": {
         "title": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
         "summary": "Après un échange téléphonique avec son homologue russe, le président américain a annoncé, vendredi, deux cessez-le-feu entre Moscou et Kiev.",
@@ -154,5 +148,23 @@
         "summary": "Assistant du sélectionneur Fabien Galthié et entraîneur des avants depuis 2019, William Servat a été démis de ses fonctions vendredi. Lors des derniers matchs, le XV de France était apparu en difficulté en mêlée, le secteur dont il était notamment chargé.",
         "link": "https://www.lemonde.fr/sport/article/2026/12/12/a-moins-d-un-an-de-la-coupe-du-monde-de-rugby-la-surprenante-eviction-de-william-servat-du-staff-du-xv-de-france_6821185_3242.html",
         "published": "2026-12-12T16:24:48+00:00"
+    },
+    "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html": {
+        "title": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
+        "summary": "« C’était un militant, un dirigeant, d’une inépuisable fidélité à l’idéal révolutionnaire du socialisme, à la lutte antifasciste et antiraciste », a réagi Jean-Luc Mélenchon. Gérard Filoche avait été exclu du PS à la fin de 2017 après la publication d’un tweet aux relents antisémites. Il avait été relaxé au tribunal.",
+        "link": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html",
+        "published": "2026-12-12T21:04:43+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html": {
+        "title": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+        "summary": "Cet accord commercial doit plus que doubler les échanges entre les deux pays et raviver leurs relations diplomatiques, qui s’étaient abîmées en 2023 à la suite d’un incident en lien avec la communauté sikh, très implantée au Canada.",
+        "link": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+        "published": "2026-12-12T23:12:42+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/12/en-israel-un-parti-ultraorthodoxe-reproche-a-yair-lapid-ministre-des-affaires-etrangeres-d-avoir-travaille-pendant-le-shabbat_6821206_3210.html": {
+        "title": "En Israël, un parti ultraorthodoxe reproche à Yaïr Lapid, ministre des affaires étrangères, d’avoir travaillé pendant le shabbat",
+        "summary": "Yaïr Lapid s’est entretenu avec plusieurs dirigeants internationaux depuis sa prise de fonctions jeudi soir. « Cette activité, qui ne vise pas à sauver des vies (…) constitue une provocation délibérée à l’encontre de millions de juifs en Israël et dans le monde qui observent et respectent le shabbat », a estimé le parti Shass.",
+        "link": "https://www.lemonde.fr/international/article/2026/12/12/en-israel-un-parti-ultraorthodoxe-reproche-a-yair-lapid-ministre-des-affaires-etrangeres-d-avoir-travaille-pendant-le-shabbat_6821206_3210.html",
+        "published": "2026-12-12T21:51:20+00:00"
     }
 }
