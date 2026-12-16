@@ -143,12 +143,6 @@
         "link": "https://www.lemonde.fr/sport/article/2026/12/15/le-difficile-equilibre-de-philippe-diallo-entre-la-gestion-d-une-federation-francaise-de-football-sous-tension-et-la-campagne-pour-la-presidence-de-la-fifa_6821901_3242.html",
         "published": "2026-12-15T18:47:37+00:00"
     },
-    "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html": {
-        "title": "L’hommage national à Ginette Kolinka ne peut pas avoir lieu en « excluant » le RN, estime Marine Le Pen ; Emmanuel Macron en appelle à la « décence »",
-        "summary": "La famille de l’une des dernières rescapées du camp d’Auschwitz-Birkenau, qui envisage de ne pas assister à la cérémonie si le parti d’extrême droite est présent, peut « refuser l’hommage national » si elle y voit « un inconvénient », a affirmé la candidate à l’élection présidentielle.",
-        "link": "https://www.lemonde.fr/politique/article/2026/12/15/l-hommage-national-a-ginette-kolinka-ne-peut-pas-avoir-lieu-en-excluant-le-rn-estime-marine-le-pen_6821803_823448.html",
-        "published": "2026-12-15T08:47:33+00:00"
-    },
     "https://www.lemonde.fr/societe/article/2026/12/15/au-proces-de-la-duchere-a-lyon-un-requisitoire-pour-sortir-du-piege-du-narcotrafic_6821917_3224.html": {
         "title": "Au procès de la Duchère à Lyon, un réquisitoire pour « sortir du piège du narcotrafic »",
         "summary": "Des peines de huit à trente ans de réclusion ont été requises contre les principaux accusés d’une série de crimes sur fonds de trafic de stupéfiants. Pour les deux avocats généraux, « une nouvelle stratégie judiciaire » doit répondre à la puissance et l’organisation des réseaux.",
@@ -280,5 +274,101 @@
         "summary": "Actions en direct, fonds ou ETF… des milliers de supports sont éligibles au plan d’épargne en actions. Il est même possible de s’exposer à des actifs non européens.",
         "link": "https://www.lemonde.fr/argent/article/2026/12/16/quelle-strategie-pour-bien-investir-sur-son-pea_6822139_1657007.html",
         "published": "2026-12-16T05:00:07+00:00"
+    },
+    "https://www.lemonde.fr/afrique/article/2026/12/16/les-nouveaux-reseaux-russes-de-recrutement-de-soldats-en-afrique_6822203_3212.html": {
+        "title": "Les nouveaux réseaux russes de recrutement de soldats en Afrique",
+        "summary": "Les recruteurs cherchent désormais des combattants ailleurs qu’au Kenya, au Ghana et en Afrique du Sud, pays dans lesquels les voies de recrutement ont été largement coupées par les autorités. Depuis 2022, 5 500 Africains ont été enrôlés par l’armée russe, attirés par des promesses d’emploi trompeuses.",
+        "link": "https://www.lemonde.fr/afrique/article/2026/12/16/les-nouveaux-reseaux-russes-de-recrutement-de-soldats-en-afrique_6822203_3212.html",
+        "published": "2026-12-16T14:00:01+00:00"
+    },
+    "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/la-societe-de-jeffrey-epstein-et-caroline-lang-a-ete-dans-le-viseur-de-la-deutsche-bank-pour-risques-de-blanchiment-et-d-exploitation-sexuelle_6822142_4355770.html": {
+        "title": "Affaire Epstein : les soupçons de la Deutsche Bank sur l’utilisation d’une société liée à Caroline Lang à des fins d’exploitation sexuelle",
+        "summary": "Dès 2019, la banque allemande s’interrogeait au sujet de plusieurs virements adressés à des artistes par Prytanee, la société de Caroline Lang et Jeffrey Epstein, selon un document confidentiel obtenu par « Le Monde ».",
+        "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/la-societe-de-jeffrey-epstein-et-caroline-lang-a-ete-dans-le-viseur-de-la-deutsche-bank-pour-risques-de-blanchiment-et-d-exploitation-sexuelle_6822142_4355770.html",
+        "published": "2026-12-16T05:00:15+00:00"
+    },
+    "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html": {
+        "title": "EN DIRECT, présidentielle 2027 | « Nous ne participerons pas plus longtemps à cette mascarade budgétaire » : les sénateurs LR quittent la séance de questions au gouvernement",
+        "summary": "S’adressant au premier ministre, le sénateur Mathieu Darnaud (Les Républicains) déclare qu’il ne s’« épancher[a] pas plus longtemps sur le contenu de ce 49.3 tant il dit tout sur l’écart qu’il y a entre ce que nous avions proposé et ce que vous avez acté ».",
+        "link": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-le-budget-de-la-secu-definitivement-adopte-par-l-assemblee-apres-le-rejet-de-deux-motions-de-censure_6821351_823448.html",
+        "published": "2026-12-16T12:37:00+00:00"
+    },
+    "https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html": {
+        "title": "A La Réunion, Marine Le Pen renvoyée à ses ambiguïtés sur l’esclavage",
+        "summary": "Une trentaine d’opposants ont manifesté contre le dépôt d’une gerbe devant le monument commémorant l’abolition de l’esclavage, à Saint-Pierre, perturbant le déplacement de trois jours de la candidate du RN à la présidentelle 2027 sur l’île, verrouillé et à bonne distance de la population.",
+        "link": "https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html",
+        "published": "2026-12-16T15:30:04+00:00"
+    },
+    "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html": {
+        "title": "Soudan : des frappes de drones de paramilitaires à la frontière avec l’Ethiopie ; les pays du G7 et l’UE appellent à la « désescalade »",
+        "summary": "L’Ethiopie, qui partage au nord-ouest une frontière de près de 750 kilomètres avec le Soudan, est régulièrement accusée d’être alliée aux paramilitaires soudanais des Forces de soutien rapide, contre l’armée soudanaise.",
+        "link": "https://www.lemonde.fr/afrique/article/2026/12/16/soudan-des-frappes-de-drones-de-paramilitaires-a-la-frontiere-avec-l-ethiopie-les-pays-du-g7-et-l-ue-appellent-a-la-desescalade_6822230_3212.html",
+        "published": "2026-12-16T15:51:01+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html": {
+        "title": "Au Japon, un couple de franco-japonaises au cœur du combat pour la reconnaissance du mariage homosexuel",
+        "summary": "La ville d’Amagasaki a décidé, mardi 15 décembre, de faire appel de la décision inédite, prononcée début décembre, qui l’obligeait à reconnaître le certificat de mariage de la Japonaise Rei Watanabe-Prosper et la Française Coralie Watanabe-Prosper.",
+        "link": "https://www.lemonde.fr/international/article/2026/12/16/au-japon-un-couple-de-franco-japonaises-au-c-ur-du-combat-pour-la-reconnaissance-du-mariage-homosexuel_6822211_3210.html",
+        "published": "2026-12-16T15:00:02+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/16/a-l-onu-la-france-joue-la-montre-pour-trouver-un-successeur-a-la-finul-dans-le-sud-du-liban-pas-de-veritable-plan-de-sortie-de-crise_6822199_3210.html": {
+        "title": "A l’ONU, la France joue la montre pour trouver un successeur à la Finul dans le sud du Liban : « Pas de véritable plan de sortie de crise »",
+        "summary": "La comparaison entre la première mouture du projet de résolution pour l’après-Finul au Liban proposée par la France et sa version révisée montre des concessions importantes, notamment la suppression de la mention explicite du retrait des troupes israéliennes du sud du Liban. Paris espère que le texte sera adopté le 17 décembre par le Conseil de sécurité de l’ONU.",
+        "link": "https://www.lemonde.fr/international/article/2026/12/16/a-l-onu-la-france-joue-la-montre-pour-trouver-un-successeur-a-la-finul-dans-le-sud-du-liban-pas-de-veritable-plan-de-sortie-de-crise_6822199_3210.html",
+        "published": "2026-12-16T13:31:30+00:00"
+    },
+    "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html": {
+        "title": "L’influenceuse Lou Suco, placée en garde à vue pour « menaces de mort » contre Rodolphe Saadé, comparaîtra en mars 2027",
+        "summary": "Auprès du « Monde », le parquet de Marseille explique que la créatrice de contenu, suivie sur Instagram par 45 000 personnes, avait partagé, le 6 décembre, un portrait du milliardaire franco-libanais accompagné d’un émoji « pistolet » et de la mention « kill the rich ».",
+        "link": "https://www.lemonde.fr/pixels/article/2026/12/16/l-influenceuse-lou-suco-placee-en-garde-a-vue-pour-menaces-de-mort-contre-rodolphe-saade-comparaitra-en-mars-2027_6822206_4408996.html",
+        "published": "2026-12-16T14:23:31+00:00"
+    },
+    "https://www.lemonde.fr/livres/article/2026/12/16/olivier-nora-sort-du-silence-huit-mois-apres-son-eviction-de-la-direction-de-grasset_6822209_3260.html": {
+        "title": "Olivier Nora sort du silence, huit mois après son éviction de la direction de Grasset",
+        "summary": "Son limogeage de la maison d’édition qu’il dirigeait depuis vingt-six ans reste « une séquence illisible », dit l’éditeur, dans un entretien accordé au « Nouvel Obs ». Il précise n’avoir jamais rencontré Vincent Bolloré.",
+        "link": "https://www.lemonde.fr/livres/article/2026/12/16/olivier-nora-sort-du-silence-huit-mois-apres-son-eviction-de-la-direction-de-grasset_6822209_3260.html",
+        "published": "2026-12-16T14:40:58+00:00"
+    },
+    "https://www.lemonde.fr/economie/article/2026/12/16/le-patron-de-palantir-alex-karp-grand-pourfendeur-de-l-europe-se-fait-batir-une-villa-de-luxe-au-liechtenstein_6822169_3234.html": {
+        "title": "Alex Karp, le fondateur de Palentir qui méprise l’Europe pour mieux s’y réfugier",
+        "summary": "Dans la petite principauté alpine, le milliardaire américain bénéficie de dérogations foncières et d’un régime fiscal particulièrement avantageux. Un traitement de faveur qui suscite une inhabituelle fronde politique.",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/16/le-patron-de-palantir-alex-karp-grand-pourfendeur-de-l-europe-se-fait-batir-une-villa-de-luxe-au-liechtenstein_6822169_3234.html",
+        "published": "2026-12-16T09:00:06+00:00"
+    },
+    "https://www.lemonde.fr/planete/article/2026/12/16/inondations-dans-l-himalaya-le-nepal-confirme-la-mort-ou-la-disparition-de-4-627-personnes_6822198_3244.html": {
+        "title": "Inondations dans l’Himalaya en août : le Népal confirme la mort ou la disparition de 4 627 personnes",
+        "summary": "Des analyses ADN inédites mobilisent des experts internationaux pour identifier les victimes, tandis que de nouvelles lois accélèrent la reconnaissance officielle des disparus au Népal.",
+        "link": "https://www.lemonde.fr/planete/article/2026/12/16/inondations-dans-l-himalaya-le-nepal-confirme-la-mort-ou-la-disparition-de-4-627-personnes_6822198_3244.html",
+        "published": "2026-12-16T13:12:38+00:00"
+    },
+    "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html": {
+        "title": "Dans l’affaire « Cumcum », une fraude à l’impôt sur les dividendes, une victoire nette pour l’administration fiscale face à la Société générale",
+        "summary": "Une instance consultative rattachée à Bercy a rendu un avis défavorable à la banque, qui l’avait saisie après une rectification fiscale à plus de 200 millions d’euros. Cette affaire de fraude à l’impôt sur les dividendes coûte à l’Etat plusieurs milliards d’euros chaque année.",
+        "link": "https://www.lemonde.fr/les-decodeurs/article/2026/12/16/affaire-cumcum-l-administration-fiscale-confortee-face-a-la-societe-generale_6822187_4355770.html",
+        "published": "2026-12-16T11:30:05+00:00"
+    },
+    "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html": {
+        "title": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+        "summary": "Le territoire de Plaine Commune regroupant huit villes de Seine-Saint-Denis a voté un moratoire sur l’installation de nouveaux centres de données. La Seine-Saint-Denis a longtemps été un eldorado pour les opérateurs de data centers.",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
+        "published": "2026-12-16T14:58:19+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/16/hartmut-rosa-le-reve-europeen-reste-le-meilleur-antidote-contre-la-guerre-meme-si-l-allemagne-semble-ne-pas-toujours-le-comprendre_6822156_3210.html": {
+        "title": "Hartmut Rosa : « Le rêve européen reste le meilleur antidote contre la guerre, même si l’Allemagne semble ne pas toujours le comprendre »",
+        "summary": "Le philosophe allemand revient, dans un entretien au « Monde », sur l’accession au pouvoir de la formation d’extrême droite Alternative für Deutschland en Saxe-Anhalt, jugeant de façon très critique sa mise à l’écart par les grands partis. « On ne peut pas imiter l’extrême droite tout en refusant de lui parler », lance-t-il, dans une adresse à la CDU du chancelier Friedrich Merz.",
+        "link": "https://www.lemonde.fr/international/article/2026/12/16/hartmut-rosa-le-reve-europeen-reste-le-meilleur-antidote-contre-la-guerre-meme-si-l-allemagne-semble-ne-pas-toujours-le-comprendre_6822156_3210.html",
+        "published": "2026-12-16T07:00:18+00:00"
+    },
+    "https://www.lemonde.fr/m-le-mag/article/2026/12/16/au-musee-matisse-a-nice-les-uvres-de-l-americain-alex-katz-dialoguent-avec-celles-du-maitre-francais_6822213_4500055.html": {
+        "title": "Au Musée Matisse, à Nice, les œuvres de l’Américain Alex Katz dialoguent avec celles du maître français",
+        "summary": "A la fin des années 1940, le peintre Alex Katz, aujourd’hui âgé de 99 ans, découvre le travail d’Henri Matisse. Alors qu’il est l’invité du Musée Matisse de Nice, où ses toiles entrent en résonance avec celles du Français, « M » publie chaque semaine une des œuvres de l’Américain tirées de cette sélection.",
+        "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/16/au-musee-matisse-a-nice-les-uvres-de-l-americain-alex-katz-dialoguent-avec-celles-du-maitre-francais_6822213_4500055.html",
+        "published": "2026-12-16T15:00:11+00:00"
+    },
+    "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html": {
+        "title": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
+        "summary": "La plateforme de réservation de nuitée touristique est condamnée pour plusieurs manquements dont l’absence de déclaration et de reversement de la taxe de séjour entre 2020 et 2021.",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
+        "published": "2026-12-16T15:09:50+00:00"
     }
 }
