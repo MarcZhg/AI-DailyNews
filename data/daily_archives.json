@@ -11,23 +11,11 @@
         "link": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html",
         "published": "2026-12-18T09:33:24+00:00"
     },
-    "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html": {
-        "title": "La dette française frôle 120 % du PIB, un nouveau record historique",
-        "summary": "La dette publique est montée à 3 631 milliards d’euros fin septembre, soit 119,6 % du produit intérieur brut, du jamais-vu depuis 1946. Avec la baisse des taux auxquels l’Etat emprunte et l’adoption d’un budget, la menace d’une crise de la dette s’éloigne néanmoins.",
-        "link": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html",
-        "published": "2026-12-18T07:57:23+00:00"
-    },
     "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html": {
         "title": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique",
         "summary": "Les sites français de Sochaux et Mulhouse ferment vendredi pour trois semaines. Les salariés seront placés au chômage technique. Les usines italiennes de Fiat sont aussi durement touchées.",
         "link": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
         "published": "2026-12-18T09:30:11+00:00"
-    },
-    "https://www.lemonde.fr/international/article/2026/12/18/en-israel-flambee-de-violences-contre-les-citoyens-arabes-depuis-l-arrivee-au-pouvoir-de-gadi-eisenkot_6822785_3210.html": {
-        "title": "En Israël, flambée de violences contre les citoyens arabes depuis l’arrivée au pouvoir de Gadi Eisenkot",
-        "summary": "Une semaine après l’investiture du nouveau gouvernement, les agressions racistes, les expéditions punitives et les appels au meurtre de la part de militants d’extrême droite se multiplient en Israël et en Cisjordanie occupée. Le successeur de Benyamin Nétanyahou impute ces actes à des années d’incitation à la haine sous le précédent gouvernement.",
-        "link": "https://www.lemonde.fr/international/article/2026/12/18/en-israel-flambee-de-violences-contre-les-citoyens-arabes-depuis-l-arrivee-au-pouvoir-de-gadi-eisenkot_6822785_3210.html",
-        "published": "2026-12-18T07:57:49+00:00"
     },
     "https://www.lemonde.fr/societe/article/2026/12/18/meurtre-de-thomas-perotto-a-crepol-la-justice-confirme-que-la-circonstance-aggravante-de-racisme-est-retenue-contre-les-onze-accuses_6822812_3224.html": {
         "title": "Meurtre de Thomas Perotto à Crépol : la justice confirme que la circonstance aggravante de racisme est retenue contre les onze accusés",
@@ -328,5 +316,47 @@
         "summary": "Paru en 1979, le classique de l’historien britannique est enfin traduit en français, au moment où l’intelligence artificielle promet une autre révolution.",
         "link": "https://www.lemonde.fr/livres/article/2026/12/19/de-la-memoire-a-l-ecrit-de-michael-clanchy-histoire-d-une-grande-rupture_6823385_3260.html",
         "published": "2026-12-19T06:00:06+00:00"
+    },
+    "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html": {
+        "title": "Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite",
+        "summary": "« La France sous dépendances » (3/8). Si les grands opérateurs que sont Orange, SFR, Bouygues Telecom et Free restent contrôlés par l’Etat ou des milliardaires français, le pays dépend de plus en plus d’intérêts étrangers, en particulier américains.",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html",
+        "published": "2026-12-19T05:00:08+00:00"
+    },
+    "https://www.lemonde.fr/societe/article/2026/12/19/des-le-debut-du-mouvement-social-il-y-a-eu-des-policiers-en-garde-a-vue-des-deferements-le-patron-de-l-igpn-defend-la-police-des-polices_6823250_3224.html": {
+        "title": "« Dès le début du mouvement social, il y a eu des policiers en garde à vue, des défèrements » : le patron de l’IGPN défend la « police des polices »",
+        "summary": "Le magistrat Stéphane Hardouin, qui se dit favorable à une généralisation des caméras-piétons, dresse le bilan inédit des procédures en cours dans un entretien au « Monde ». Depuis le début du mouvement lycéen, 457 enquêtes judiciaires ont été ouvertes, dont 39 pour « des blessures avec infirmité permanente, mutilantes, perforantes ». Plus que les LBD, l’usage des grenades assourdissantes est souvent en cause.",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/19/des-le-debut-du-mouvement-social-il-y-a-eu-des-policiers-en-garde-a-vue-des-deferements-le-patron-de-l-igpn-defend-la-police-des-polices_6823250_3224.html",
+        "published": "2026-12-19T04:00:01+00:00"
+    },
+    "https://www.lemonde.fr/idees/article/2026/12/19/un-budget-2027-adopte-mais-un-compromis-introuvable_6823407_3232.html": {
+        "title": "Un budget 2027 adopté, mais un compromis introuvable",
+        "summary": "La France est parvenue vendredi, non sans mal, à se doter d’un budget en l’absence de majorité. Mais celui-ci doit son adoption à l’épuisement des procédures plus qu’à un accord sur les efforts à fournir pour tenir la trajectoire des finances publiques.",
+        "link": "https://www.lemonde.fr/idees/article/2026/12/19/un-budget-2027-adopte-mais-un-compromis-introuvable_6823407_3232.html",
+        "published": "2026-12-19T10:30:10+00:00"
+    },
+    "https://www.lemonde.fr/m-le-mag/article/2026/12/19/marshall-rosenberg-le-pere-de-la-communication-non-violente-disait-que-dans-la-vie-on-a-le-choix-entre-etre-heureux-et-avoir-raison-faut-y-penser-quand-on-est-a-table_6823399_4500055.html": {
+        "title": "« Marshall Rosenberg, le père de la communication non violente, disait que, “dans la vie, on a le choix entre être heureux et avoir raison”. Faut y penser quand on est à table ! »",
+        "summary": "Dans sa chronique, Guillemette Faure met en lumière les transformations invisibles de notre époque. Cette semaine, la fascination de notre société pour les méthodes pacifistes de résolution des conflits.",
+        "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/19/marshall-rosenberg-le-pere-de-la-communication-non-violente-disait-que-dans-la-vie-on-a-le-choix-entre-etre-heureux-et-avoir-raison-faut-y-penser-quand-on-est-a-table_6823399_4500055.html",
+        "published": "2026-12-19T09:00:07+00:00"
+    },
+    "https://www.lemonde.fr/societe/article/2026/12/19/un-incendie-en-cours-sur-le-site-industriel-de-safran-classe-seveso-a-molsheim-trois-blesses-legers-selon-la-prefecture_6823408_3224.html": {
+        "title": "Ce que l’on sait sur l’incendie qui a touché un site industriel de Safran classé Seveso à Molsheim",
+        "summary": "Le feu a été « maîtrisé », a fait savoir le maire de Molsheim, tandis que la préfecture assure que les mesures pratiquées sur place ne montrent « aucun risque de toxicité dans les fumées liées à cet événement ». Quatre personnes ont été légèrement blessées.",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/19/un-incendie-en-cours-sur-le-site-industriel-de-safran-classe-seveso-a-molsheim-trois-blesses-legers-selon-la-prefecture_6823408_3224.html",
+        "published": "2026-12-19T10:31:38+00:00"
+    },
+    "https://www.lemonde.fr/m-styles/article/2026/12/19/que-faire-que-voir-ou-aller-l-agenda-culturel-et-lifestyle-a-partir-du-19-decembre_6823386_4497319.html": {
+        "title": "Que faire, que voir, où aller ? L’agenda culturel et lifestyle à partir du 19 décembre",
+        "summary": "Chaque samedi, « Le Goût du Monde » vous propose sa sélection de rendez-vous et d’adresses, à Paris et partout en France. Cette semaine, cent ans de couvertures du « New Yorker » et une exposition de vêtements d’artistes à Paris, et Matisse en duo avec Alex Katz à Nice.",
+        "link": "https://www.lemonde.fr/m-styles/article/2026/12/19/que-faire-que-voir-ou-aller-l-agenda-culturel-et-lifestyle-a-partir-du-19-decembre_6823386_4497319.html",
+        "published": "2026-12-19T06:00:10+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html": {
+        "title": "Au Liban, l’ONU acte le retrait d’une Finul affaiblie, laissant craindre un « vide sécuritaire » dans le sud du pays",
+        "summary": "La résolution adoptée, vendredi, par le Conseil de sécurité des Nations unies réduit les prérogatives de la Force intérimaire déployée au Liban depuis 2006. Mais elle ne règle pas la question cruciale de son remplacement, alors que les Etats-Unis ont récemment proposé, en dehors du cadre onusien, une « Initiative pour la souveraineté du Liban ».",
+        "link": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html",
+        "published": "2026-12-19T07:27:44+00:00"
     }
 }
