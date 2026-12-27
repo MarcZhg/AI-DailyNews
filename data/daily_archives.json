@@ -1,22 +1,4 @@
 {
-    "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html": {
-        "title": "Tchad : plusieurs militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
-        "summary": "Au moins vingt-quatre soldats ont été tués et plus de 100 blessés lors d’affrontements avec le groupe djihadiste, jeudi, dans la région du lac Tchad, selon l’Agence France-Presse qui s’appuie sur des sources concordantes.",
-        "link": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
-        "published": "2026-12-26T00:01:26+00:00"
-    },
-    "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html": {
-        "title": "Un groupe irakien pro-Iran revendique une attaque menée jeudi au Koweït",
-        "summary": "Les groupes irakiens pro-iraniens, que Washington désigne comme « organisations terroristes », ont régulièrement pris pour cible les intérêts américains en Irak.",
-        "link": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
-        "published": "2026-12-25T22:12:24+00:00"
-    },
-    "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html": {
-        "title": "En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño",
-        "summary": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays.",
-        "link": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
-        "published": "2026-12-25T23:04:39+00:00"
-    },
     "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html": {
         "title": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
         "summary": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitionné dans l’enquête sur les fuites en provenance du ministère de l’intérieur.",
@@ -256,5 +238,11 @@
         "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.",
         "link": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
         "published": "2026-12-26T21:50:29+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html": {
+        "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
+        "summary": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche.",
+        "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+        "published": "2026-12-26T23:45:21+00:00"
     }
 }
