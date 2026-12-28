@@ -1,16 +1,4 @@
 {
-    "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html": {
-        "title": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
-        "summary": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.",
-        "link": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
-        "published": "2026-12-26T21:50:29+00:00"
-    },
-    "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html": {
-        "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
-        "summary": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche.",
-        "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
-        "published": "2026-12-26T23:45:21+00:00"
-    },
     "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html": {
         "title": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est",
         "summary": "A la lisière de la Russie et de la Biélorussie, les clôtures et les barbelés érigés historiquement pour bloquer les migrants se doublent désormais de fossés antichars et d’obstacles destinés à freiner une éventuelle offensive russe.",
@@ -268,5 +256,17 @@
         "summary": "Nommé coadjuteur du diocèse en 2023, puis évêque en 2025, Monseigneur François Touvet hérite d’années de mauvaise gestion par son prédécesseur. Près de 20 % du clergé du diocèse est « en difficulté » pour des « problèmes » « moraux », « canoniques » ou « judiciaires ».",
         "link": "https://www.lemonde.fr/societe/article/2026/12/27/dans-le-diocese-de-frejus-toulon-les-efforts-de-l-eveque-francois-touvet-pour-remettre-les-affaires-en-ordre_6825891_3224.html",
         "published": "2026-12-27T16:30:09+00:00"
+    },
+    "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html": {
+        "title": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+        "summary": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
+        "link": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+        "published": "2026-12-28T01:08:10+00:00"
+    },
+    "https://www.lemonde.fr/societe/article/2026/12/27/une-fille-de-6-ans-est-morte-dans-un-accident-de-manege-dans-l-herault_6825901_3224.html": {
+        "title": "Accident de manège à La Grande-Motte : une fillette de 6 ans est morte",
+        "summary": "La fillette, qui était accompagnée de ses grands-parents et qui est originaire de Lunel, est tombée sur les rails du manège, alors que ce dernier était en fonctionnement, a précisé le maire de la Grande-Motte, Stéphan Rossignol.",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/27/une-fille-de-6-ans-est-morte-dans-un-accident-de-manege-dans-l-herault_6825901_3224.html",
+        "published": "2026-12-27T18:09:08+00:00"
     }
 }
