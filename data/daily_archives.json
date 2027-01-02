@@ -1,16 +1,4 @@
 {
-    "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html": {
-        "title": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
-        "summary": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
-        "link": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
-        "published": "2026-12-31T23:41:17+00:00"
-    },
-    "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html": {
-        "title": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
-        "summary": "Les deux parties ont annoncé le début, le 31 décembre au soir, d’une « pause humanitaire » prévoyant l’interruption des hostilités « sur tous les fronts actifs ».",
-        "link": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html",
-        "published": "2026-12-31T22:54:56+00:00"
-    },
     "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html": {
         "title": "EN DIRECT, tempête Eric : les Landes et la Gironde en vigilance rouge pour pluie et inondation ; des rafales jusqu’à 140 km/h enregistrées sur la pointe bretonne",
         "summary": "La tempête, qui affectera plus des deux tiers de la France hexagonale à partir de vendredi matin, cause déjà de fortes rafales de vent. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits. Soixante-six autres départements sont placés en vigilance orange.",
@@ -46,12 +34,6 @@
         "summary": "« Le sport sous influence » (4/6). En intégrant des créateurs de contenu dans son dispositif de communication, le Grand Chelem américain a provoqué l’ire des joueurs, dérangés par des comportements parfois peu respectueux. Il n’entend pourtant pas faire marche arrière.",
         "link": "https://www.lemonde.fr/sport/article/2027/01/01/quand-l-us-open-invite-des-influenceurs-pour-faire-du-tournoi-un-disneyland-du-tennis_6827294_3242.html",
         "published": "2027-01-01T09:30:09+00:00"
-    },
-    "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html": {
-        "title": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
-        "summary": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».",
-        "link": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
-        "published": "2027-01-01T01:32:27+00:00"
     },
     "https://www.lemonde.fr/societe/article/2027/01/01/feminicides-un-nombre-qui-stagne-en-2026-les-associations-reclament-de-nouveaux-moyens_6827290_3224.html": {
         "title": "Féminicides : un nombre qui reste stable en 2026, les associations réclament de nouveaux moyens",
@@ -232,5 +214,23 @@
         "summary": "Entre 1961 et 1984, le cinéaste romain avait signé plus d’une quinzaine de westerns, « giallo » et films policiers. Il s’est éteint le 31 décembre 2026, à l’âge de 95 ans.",
         "link": "https://www.lemonde.fr/disparitions/article/2027/01/01/le-realisateur-romolo-guerrieri-artisan-majeur-du-cinema-de-genre-italien-est-mort_6827339_3382.html",
         "published": "2027-01-01T19:41:31+00:00"
+    },
+    "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html": {
+        "title": "EN DIRECT, Iran : ​Donald Trump annonce que les Etats-Unis ont bombardé massivement l’Iran pour « éradiquer » les gardiens de la révolution ; Israël confirme une opération « conjointe »",
+        "summary": "Les frappes visent les capacités nucléaires et militaires de l’Iran, a dit le premier ministre israélien, Gadi Eisenkot. Dans un message publié sur Truth Social, le président américain évoque « la conduite de plus en plus audacieuse de l’Iran ces derniers mois », énumérant une série d’actes menaçants attribués à Téhéran. Plusieurs pays du Moyen-Orient ont signalé des explosions et des missiles dans leur espace aérien, après le lancement de l’offensive.",
+        "link": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-iran-des-explosions-entendues-a-teheran-et-a-machhad-deuxieme-ville-du-pays_6827344_3210.html",
+        "published": "2027-01-01T22:45:31+00:00"
+    },
+    "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html": {
+        "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
+        "summary": "Dix-sept départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque d’avalanches.",
+        "link": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
+        "published": "2027-01-01T22:24:04+00:00"
+    },
+    "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html": {
+        "title": "Louie Pérez, cofondateur du groupe Los Lobos et auteur du tube « La Bamba », est mort",
+        "summary": "Los Lobos a atteint la célébrité mondiale à la fin des années 1980, notamment grâce à ce morceau, reprise entraînante d’une chanson traditionnelle mexicaine qui a fait danser plusieurs générations.",
+        "link": "https://www.lemonde.fr/culture/article/2027/01/01/louie-perez-cofondateur-du-groupe-los-lobos-et-auteur-du-tube-la-bamba-est-mort_6827342_3246.html",
+        "published": "2027-01-01T20:35:02+00:00"
     }
 }
